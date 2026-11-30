@@ -6,3 +6,4 @@
 *.exe
 *.gch
 tags
+/stm8flash
